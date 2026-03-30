@@ -1,0 +1,125 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0f0f1a;
+    color: white;
+}
+
+/* Navbar */
+.custom-nav {
+    background: #1a1a2e;
+}
+
+.purple {
+    color: #a855f7;
+}
+/* NAV LINKS */
+.nav-link {
+    position: relative;
+    transition: 0.3s;
+}
+
+
+.nav-link:hover {
+    transform: translateY(-3px);
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background: #a855f7;
+    transition: 0.3s;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+
+.navbar-dark .nav-link {
+    color: #ccc;
+}
+
+.navbar-dark .nav-link:hover {
+    color: #a855f7;
+}
+.light-mode .nav-link {
+    color: #555;
+}
+
+.light-mode .nav-link:hover {
+    color: #6d28d9; 
+}
+
+
+.light-mode .nav-link::after {
+    background: #6d28d9;
+}
+
+.toggle-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+}
+
+
+/* Hero */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Sections */
+section {
+    padding: 80px 0;
+}
+
+/* Image */
+.profile-img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+
+}
+
+/* Cards */
+.card {
+    background: #1e1e2f;
+    border: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* Button */
+.btn-purple {
+    background: #a855f7;
+    color: white;
+}
+
+/* Dark Mode */
+.light-mode {
+    background: #ffffff;
+    color: #000;
+}
+
+.light-mode .card {
+    background: #f1f1f1;
+    color: #000;
+}
+
+.light-mode .custom-nav {
+    background: #ddd;
+}
